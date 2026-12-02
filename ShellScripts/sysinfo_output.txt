@@ -1,0 +1,26 @@
+========================================
+        SYSTEM INFORMATION
+========================================
+
+Hostname:
+Laptop
+
+Operating System:
+Ubuntu 26.04.1 LTS
+
+Kernel Version:
+6.18.58.1-microsoft-standard-WSL2
+
+CPU:
+AMD Athlon Silver 3050U with Radeon Graphics
+
+CPU Cores:
+2
+
+Memory:
+Total: 2.8Gi | Used: 403Mi | Available: 2.4Gi
+
+Disk Usage:
+Total: 1007G | Used: 2.6G | Available: 954G | Usage: 1%
+
+========================================
